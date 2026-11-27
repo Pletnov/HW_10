@@ -1,0 +1,1 @@
+Для запуску напишіть в консолі cd api_app => npm i => npm run dev

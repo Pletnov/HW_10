@@ -1,0 +1,1 @@
+Для запуску напишіть в консолі cd my-app-react-client => npm i => npm run start
